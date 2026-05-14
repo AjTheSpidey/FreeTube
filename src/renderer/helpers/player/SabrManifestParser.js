@@ -642,12 +642,12 @@ function createChapterStreams(chapters, currentId) {
       chapter.startSeconds,
       chapter.endSeconds,
       () => [],
-      0,
-      null,
-      null,
-      0,
-      0,
-      Infinity
+      /* startByte= */ 0,
+      /* endByte= */ null,
+      /* initSegmentReference= */ null,
+      /* timestampOffset= */ 0,
+      /* appendWindowStart= */ 0,
+      /* appendWindowEnd= */ Infinity,
     )
 
     reference.setMetadata({
